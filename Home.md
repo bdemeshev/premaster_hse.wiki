@@ -1,4 +1,4 @@
 # Материалы для вступительных в магистратуру:
 * Образцы [прошлых экзаменов](https://github.com/bdemeshev/premaster_hse/raw/master/premaster_exam_collection/premaster_exam_collection.pdf)
-* Учебник по линейной алгебре
-* Учебник по анализу функций одной переменной
+* Дмитрий Первушин, [Линейная алгебра](https://github.com/bdemeshev/premaster_hse/raw/master/useful_books/pervouchine%2C%20linear%20algebra.pdf)
+* Джеффри Локшин, [Анализ функций одной переменной](https://github.com/bdemeshev/premaster_hse/raw/master/useful_books/lockshin%2C%20calculus.pdf)
